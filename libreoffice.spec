@@ -2631,7 +2631,11 @@ touch autogen.lastrun
 export QT6DIR=%{_libdir}/qt6
 export KF6INC=%{_includedir}/KF6/KConfig
 %configure \
+%ifarch znver1
+	--with-parallelism=8 \
+%else
 	%{?_smp_mflags:--with-parallelism="`getconf _NPROCESSORS_ONLN`"} \
+%endif
 	--with-vendor=OpenMandriva \
 	--with-build-version="OpenMandriva %{version}-%{release}" \
 	--with-gdrive-client-id="%{google_default_client_id}" \
