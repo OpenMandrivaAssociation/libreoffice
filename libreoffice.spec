@@ -131,6 +131,9 @@ Patch203:	libreoffice-5.4-std_thread.patch
 Patch204:   fix_box2d_3.patch
 # flex 2.6.11 dropped yy_fatal_error; the dead call in sqlflex.l no longer compiles
 Patch205:	libreoffice-26.8.3.1-flex-2.6.11.patch
+# Box2D 3.2 renamed b2ChainDef.count and b2Body_ApplyMassFromShapes.
+# aarch64 cooker is still 3.1.1, so the old names stay behind the version check.
+Patch206:	libreoffice-26.8.3.1-box2d-3.2.patch
 
 %if %{with icecream}
 BuildRequires:	icecream
