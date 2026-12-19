@@ -42,8 +42,8 @@
 %if %{defined beta}
 %define relurl		http://dev-builds.libreoffice.org/pre-releases/src
 %else
-# Official tarballs live under the 3-component version (26.8.3), not 26.8.3.1
-%define lo_srcver	26.8.3
+# Official tarballs live under the 3-component version (26.8.4), not 26.8.4.1
+%define lo_srcver	26.8.4
 %define relurl		http://download.documentfoundation.org/libreoffice/src/%{lo_srcver}
 %endif
 %define devurl		http://dev-www.libreoffice.org/ooo_external
@@ -63,8 +63,8 @@
 
 Summary:	Office suite 
 Name:		libreoffice
-Version:	26.8.3.1
-Release:	%{?beta:0.%{beta}.}3
+Version:	26.8.4.1
+Release:	%{?beta:0.%{beta}.}1
 Source0:	%{relurl}/%{ooname}-%{version}%{?beta:.%{beta}}.tar.xz
 Source1:	%{relurl}/%{ooname}-help-%{version}%{?beta:.%{beta}}.tar.xz
 Source2:	%{relurl}/%{ooname}-translations-%{version}%{?beta:.%{beta}}.tar.xz
@@ -130,10 +130,10 @@ Patch202:	0001-disable-firebird-unit-test.patch
 Patch203:	libreoffice-5.4-std_thread.patch
 Patch204:   fix_box2d_3.patch
 # flex 2.6.11 dropped yy_fatal_error; the dead call in sqlflex.l no longer compiles
-Patch205:	libreoffice-26.8.3.1-flex-2.6.11.patch
+Patch205:	libreoffice-26.8.4.1-flex-2.6.11.patch
 # Box2D 3.2 renamed b2ChainDef.count and b2Body_ApplyMassFromShapes.
 # aarch64 cooker is still 3.1.1, so the old names stay behind the version check.
-Patch206:	libreoffice-26.8.3.1-box2d-3.2.patch
+Patch206:	libreoffice-26.8.4.1-box2d-3.2.patch
 
 %if %{with icecream}
 BuildRequires:	icecream

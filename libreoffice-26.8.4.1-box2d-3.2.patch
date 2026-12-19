@@ -1,5 +1,5 @@
---- libreoffice-26.8.3.1/slideshow/source/engine/box2dtools.cxx
-+++ libreoffice-26.8.3.1/slideshow/source/engine/box2dtools.cxx
+--- libreoffice-26.8.4.1/slideshow/source/engine/box2dtools.cxx
++++ libreoffice-26.8.4.1/slideshow/source/engine/box2dtools.cxx
 @@ -306,9 +306,13 @@
      b2Vec2 aEdgePoints[4] = { { 0, 0 }, { 0, -fHeight }, { fWidth, -fHeight }, { fWidth, 0 } };
  
